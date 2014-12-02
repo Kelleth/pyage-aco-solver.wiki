@@ -4,7 +4,7 @@ The travelling salesman problem (TSP) asks the following question: Given a list 
 ## Ant Colony Optimization
 In this ACO algorithm implementation, each ant gets a randomly chosen start city. Beginning from this city, the ant chooses the next city according to it's path attractiveness. After visiting all cities exactly once, ant finishes his trip and returns found path as solution proposal. The ants travel in sequence, but order is random. Each ant deposits some amount of specific pheromone on his path depending on found solution quality. After each iteration (after all ants finish trip), pheromone lying on path starts to evaporate.
 
-Different ants use different rules for computing path attractiveness.
+Different ants use different rules (consider different path's properties) for computing path attractiveness.
 
 #### Iteration
 * Iteration stars with shuffling ants which guarantees random order in each iteration. 
@@ -13,10 +13,10 @@ Different ants use different rules for computing path attractiveness.
 * When colony finish the trip, all pheromones are updated according to evaporation formula.
 
 #### Choosing path
-The first step in determining the next city is attractiveness value for all available paths from actual city. To avoid local minimuam, we convert those values to probabilities. Then algorithm will randomly choose connection - paths with higher attractiveness are more likely.
+The first step in determining the next city is computing attractiveness value for all available paths from actual city. To avoid local minimuam, we convert those values to probabilities. Then ant randomly chooses city - paths with higher attractiveness are more likely.
 
 #### Pheromone update
-The ants update pheromones on visited paths in graph just after visiting all cities:<br/>
+The ants update pheromones on visited paths in graph just after visiting all cities: (finishing trip)<br/>
 `pheromone = pheromone + pheromone_deposit / total_ditance`<br/>
 Default pheromone_deposit is 1
 
@@ -28,28 +28,28 @@ Default pheromone_evaporation_coefficient is 0.1
 ##  Ants
 #### Classic Ant
 Consider both pheromone and distance while choosing path <br />
-Path attractiveness `(pheromone ^ pheromone influence) * (1 / distance ^ distance_influence)` <br />
+Path attractiveness `(pheromone ^ pheromone_influence) * (1 / distance ^ distance_influence)` <br />
 Default factors used by ant:
-* pheromone influence = 2.0
-* distance influence = 3.0
+* pheromone_influence = 2.0
+* distance_influence = 3.0
 
 #### Egocentric ant (ECAnt)
 The individuals who are "egocentric" would be more creative to try to find a new solution, finding their own way, less caring for others and for pheromone trail <br />
 Path attractiveness `(1 / distance) ^ distance_influence` <br />
 Default factors used by ant:
-* distance influence = 3.0
+* distance_influence = 3.0
 
 #### Alter Centric Ant (ACAnt)
 The individuals who are "altercentric" would follow the mass <br />
 Path attractiveness `pheromone ^ pheromone_influence` <br />
 Default factors used by ant:
-* pheromone influence = 2.0
+* pheromone_influence = 2.0
 
 #### Good Conflict Ant (GCAnt)
 These good at conflict handling will wait and observe the others <br />
 Path attractiveness `(14 * egocentric_pheromone + 2 * altercentric_pheromone + 2.5 * good_conflict_pheromone + 0.5 * bad_conflict_pheromone / 4) ^ pheromone_influence` <br />
 Default factors used by ant:
-* pheromone influence = 2.0
+* pheromone_influence = 2.0
 
 #### Bad Conflict Ant (BCAnt)
 Those bad at conflict handling will behave impulsively (in effect randomly) <br />
