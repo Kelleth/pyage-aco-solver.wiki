@@ -1,16 +1,16 @@
 ## Usage
-aco-solver should be compatible with Python 2.7.X
+aco-solver is written in Python 2.7.X
 
 ```
 Usage: python aco_solver/runner/parallel_runner.py [options] number_of_ants iterations cities_file
 ```
 
-Options:
-  * t - colony type (default 'cs')
-   * 'cs' - control sample colony
-   * 'gc' - guilt condition colony
-   * 'ac' - anger condition colony
-   * 'ca' - classic ant colony
+**Options:**
+  * t - [population type](/skwarq/pyage-aco-solver/wiki/Problem-description#populations) (default 'cs') 
+   * 'cs' - control sample population 
+   * 'gc' - guilt condition population 
+   * 'ac' - anger condition population 
+   * 'ca' - classic ant population 
   * a - pheromone influence factor (default 3.0)
   * b - distance influence factor (default 2.0)
   * r - pheromone evaporation coefficient  (0.01)
@@ -19,7 +19,7 @@ Options:
 
 ## Input
 
-Input file contains only cities coordinates in cartesian system:
+Input file contains only cities coordinates in float format:
 
 ```
 x0 y0
@@ -28,6 +28,6 @@ x2 y2
 ...
 ```
 
-Which means that city with id 0 coordinated are (x0, y0) etc.
+Which means that coordinates of city with id = 0 are (x0, y0) etc.
 
 ## Examples
