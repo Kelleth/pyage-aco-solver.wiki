@@ -2,13 +2,13 @@
 The travelling salesman problem (TSP) asks the following question: Given a list of cities and the distances between each pair of cities, what is the shortest possible route that visits each city exactly once and returns to the origin city? It is an NP-hard problem in combinatorial optimization, important in operations research and theoretical computer science - [Wikipedia](http://en.wikipedia.org/wiki/Travelling_salesman_problem)
 
 ## Ant Colony Optimization
-In this ACO algorithm implementation, each ant gets a randomly chosen start city. Beginning from this city, the ant chooses the next city according to it's path attractiveness. After visiting all cities exactly once, ant finishes his trip and returns found path as solution proposal. The ants travel in sequence and we can define different types of ants (described below). Each ant deposits some amount of specific pheromone on his path depending on found solution quality. After each iteration (after all ants trip) pheromone laying on path starts to evaporate.
+In this ACO algorithm implementation, each ant gets a randomly chosen start city. Beginning from this city, the ant chooses the next city according to it's path attractiveness. After visiting all cities exactly once, ant finishes his trip and returns found path as solution proposal. The ants travel in sequence, but order is random. Each ant deposits some amount of specific pheromone on his path depending on found solution quality. After each iteration (after all ants finish trip) pheromone lying on path, starts to evaporate.
 
 Different ants use different rules for computing path attractiveness.
 
-#### Flow
+#### Iteration
 
-#### Chosing path
+#### Choosing path
 
 #### Pheromone update
 The ants update pheromones on visited paths in graph just after visiting all cities:<br/>
