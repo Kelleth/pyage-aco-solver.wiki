@@ -2,7 +2,7 @@
 The travelling salesman problem (TSP) asks the following question: Given a list of cities and the distances between each pair of cities, what is the shortest possible route that visits each city exactly once and returns to the origin city? It is an NP-hard problem in combinatorial optimization, important in operations research and theoretical computer science - [Wikipedia](http://en.wikipedia.org/wiki/Travelling_salesman_problem)
 
 ## Ant Colony Optimization
-In this ACO algorithm implementation, each ant gets a randomly chosen start city. Beginning from this city, the ant chooses the next city according to it's path attractiveness. After visiting all cities exactly once, ant finishes his trip and returns found path as proposal solution. The ants travel in sequence, but order is random. Each ant deposits some amount of specific for it's kind pheromone on path depending on found solution distance. After each iteration (after all ants finish trip), pheromone lying on path starts to evaporate.
+In this ACO algorithm implementation, each ant gets a randomly chosen start city. Beginning from this city, the ant chooses the next city according to its path attractiveness. After visiting all cities exactly once, ant finishes his trip and returns found path as proposal solution. The ants travel in sequence, but order is random. Each ant deposits some amount of specific for its kind pheromone on path depending on found solution distance. After each iteration (after all ants finish trip), pheromone lying on path starts to evaporate.
 
 Different ants use different rules (consider different path's properties) for computing path attractiveness.
 
@@ -24,7 +24,7 @@ Pheromone consists of different 'smells':
 * unclassified pheromone - for all other ants
 Total pheromone is sum of those pheromones.
 
-The ants update only pheromone specific for it's kind in computed path just after finishing trip<br/>
+The ants update only pheromone specific for its kind in computed path just after finishing trip<br/>
 `ant_pheromone = ant_pheromone + pheromone_deposit / path_total_ditance`<br/>
 Default pheromone_deposit is 1
 
