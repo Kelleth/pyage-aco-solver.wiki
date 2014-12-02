@@ -22,6 +22,7 @@ Pheromone consists of different 'smells':
 * GCAnt pheromone
 * BCAnt pheromone
 * unclassified pheromone - for all other ants
+Total pheromone is sum of those pheromones.
 
 The ants update only pheromone specific for it's kind in computed path just after finishing trip<br/>
 `ant_pheromone = ant_pheromone + pheromone_deposit / path_total_ditance`<br/>
