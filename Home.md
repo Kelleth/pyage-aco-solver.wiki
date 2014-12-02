@@ -1,8 +1,8 @@
 ## Usage
-To run simulation, use parallel_runner.py
+aco-solver should be compatible with Python 2.7.X
 
 ```
-Usage python aco_solver/runner/parallel_runner.py [options] number_of_ants iterations cities_file
+Usage: python aco_solver/runner/parallel_runner.py [options] number_of_ants iterations cities_file
 ```
 
 Options:
@@ -18,5 +18,16 @@ Options:
   * p - allows user to specify how many times simulation should be run with the same parameters, script will run simulation as parallel process, only best solution will be printed
 
 ## Input
+
+Input file contains only cities coordinates in cartesian system:
+
+```
+x0 y0
+x1 y1
+x2 y2
+...
+```
+
+Which means that city with id 0 coordinated are (x0, y0) etc.
 
 ## Examples
