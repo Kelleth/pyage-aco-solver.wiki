@@ -1,5 +1,5 @@
 ## Usage
-aco-solver is written in Python 2.7.X
+aco-solver is compatible with Python 2.7.X
 
 ```
 Usage: python aco_solver/runner/parallel_runner.py [options] number_of_ants iterations cities_file
