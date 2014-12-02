@@ -6,16 +6,16 @@ Usage: python aco_solver/runner/parallel_runner.py [options] number_of_ants iter
 ```
 
 **Options:**
-  * t - [population type](/skwarq/pyage-aco-solver/wiki/Problem-description#populations) (default 'cs') 
+  * -t - [population type](/skwarq/pyage-aco-solver/wiki/Problem-description#populations) (default 'cs') 
    * 'cs' - control sample population 
    * 'gc' - guilt condition population 
    * 'ac' - anger condition population 
    * 'ca' - classic ant population 
-  * a - pheromone influence factor (default 3.0)
-  * b - distance influence factor (default 2.0)
-  * r - pheromone evaporation coefficient  (0.01)
-  * q - pheromone deposit (default 1.0)
-  * p - allows user to specify how many times simulation should be run with the same parameters, script will run simulation as parallel process, only best solution will be printed
+  * -a - pheromone influence factor (default 3.0)
+  * -b - distance influence factor (default 2.0)
+  * -r - pheromone evaporation coefficient  (0.01)
+  * -q - pheromone deposit (default 1.0)
+  * -p - allows user to specify how many times simulation should be run with the same parameters, script will run simulation as parallel process, only best solution will be printed
 
 ## Input
 
