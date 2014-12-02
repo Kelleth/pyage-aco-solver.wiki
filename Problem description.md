@@ -2,33 +2,40 @@
 The travelling salesman problem (TSP) asks the following question: Given a list of cities and the distances between each pair of cities, what is the shortest possible route that visits each city exactly once and returns to the origin city? It is an NP-hard problem in combinatorial optimization, important in operations research and theoretical computer science - [Wikipedia](http://en.wikipedia.org/wiki/Travelling_salesman_problem)
 
 ## Ant Colony Optimization
-In this ACO algorithm implementation, each ant gets a randomly chosen start city. Beginning from this city, the ant chooses the next city according to it's path attractiveness. After visiting all cities exactly once, ant finishes his trip and returns found path as solution proposal. The ants travel in sequence, but order is random. Each ant deposits some amount of specific pheromone on his path depending on found solution quality. After each iteration (after all ants finish trip), pheromone lying on path starts to evaporate.
+In this ACO algorithm implementation, each ant gets a randomly chosen start city. Beginning from this city, the ant chooses the next city according to it's path attractiveness. After visiting all cities exactly once, ant finishes his trip and returns found path as proposal solution. The ants travel in sequence, but order is random. Each ant deposits some amount of specific for it's kind pheromone on path depending on found solution distance. After each iteration (after all ants finish trip), pheromone lying on path starts to evaporate.
 
 Different ants use different rules (consider different path's properties) for computing path attractiveness.
 
 #### Iteration
-* Iteration stars with shuffling ants which guarantees random order in each iteration. 
-* Ants begin trip seuqentialy, by choosing random start city.
-* Each ant after finish trip update pheromone on path.
-* When colony finish the trip, all pheromones are updated according to evaporation formula.
+* Iteration stars with shuffling ants which guarantees random order in each iteration
+* Ants begin trip seuqentialy, by choosing random start city
+* Each ant after finish trip, updates pheromone on path
+* When colony finishes the trip, all pheromones are updated according to evaporation formula
 
 #### Choosing path
-The first step in determining the next city is computing attractiveness value for all available paths from actual city. To avoid local minimuam, we convert those values to probabilities. Then ant randomly chooses city - paths with higher attractiveness are more likely.
+The first step in determining the next city is computing attractiveness values for all available paths from actual city. To avoid local minimum, we convert those values to probabilities. Then ant randomly chooses city - paths with higher attractiveness are more likely.
 
 #### Pheromone update
-The ants update pheromones on visited paths in graph just after visiting all cities: (finishing trip)<br/>
-`pheromone = pheromone + pheromone_deposit / total_ditance`<br/>
+Pheromone consists of different 'smells':
+* ACAnt pheromone
+* ECAnt pheromone
+* GCAnt pheromone
+* BCAnt pheromone
+* unclassified pheromone - for all other ants
+
+The ants update only pheromone specific for it's kind in computed path just after finishing trip<br/>
+`ant_pheromone = ant_pheromone + pheromone_deposit / path_total_ditance`<br/>
 Default pheromone_deposit is 1
 
 #### Evaporation
-After all ants complete iteration, evaporation is applied to all paths (and all pheromone components) in graph:<br/>
+After all ants complete iteration, evaporation is applied to all paths in graph:<br/>
 `pheromone = (1 - pheromone_evaporation_coefficient) * pheromone` <br/>
 Default pheromone_evaporation_coefficient is 0.1
 
 ##  Ants
 #### Classic Ant
 Consider both pheromone and distance while choosing path <br />
-Path attractiveness `(pheromone ^ pheromone_influence) * (1 / distance ^ distance_influence)` <br />
+Path attractiveness `(total_pheromone ^ pheromone_influence) * (1 / distance ^ distance_influence)` <br />
 Default factors used by ant:
 * pheromone_influence = 2.0
 * distance_influence = 3.0
