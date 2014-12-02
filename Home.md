@@ -30,4 +30,7 @@ x2 y2
 
 Which means that coordinates of city with id = 0 are (x0, y0) etc.
 
-## Examples
+## Example inputs
+
+* [TSPLIBexamples](https://github.com/skwarq/pyage-aco-solver/tree/master/inputs/examples) downloaded from [TSPLIB website](http://www.iwr.uni-heidelberg.de/groups/comopt/software/TSPLIB95/) and converted to format supported by aco-solver. Best-known solutions are placed in file: **results**
+* [Generated examples](https://github.com/skwarq/pyage-aco-solver/tree/master/inputs/generated) used for simple performance tests. Additional inputs can be generated with input_generator.py by specifying number of cities and map range.
