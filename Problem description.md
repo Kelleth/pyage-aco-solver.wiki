@@ -7,7 +7,7 @@ In this ACO algorithm implementation, each ant gets a randomly chosen start city
 Different ants use different rules (consider different path's properties) for computing path attractiveness.
 
 #### Iteration
-* Iteration stars with shuffling ants which guarantees random order in each iteration
+* Iteration starts with shuffling ants which guarantees random order in each iteration
 * Ants begin trip seuqentialy, by choosing random start city
 * Each ant after finish trip, updates pheromone on path
 * When colony finishes the trip, all pheromones are updated according to evaporation formula
