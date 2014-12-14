@@ -55,7 +55,7 @@ Default factors used by ant:
 
 #### Good Conflict Ant (GCAnt)
 These good at conflict handling will wait and observe the others <br />
-Path attractiveness `(14 * egocentric_pheromone + 2 * altercentric_pheromone + 2.5 * good_conflict_pheromone + 0.5 * bad_conflict_pheromone / 4) ^ pheromone_influence` <br />
+Path attractiveness `((14 * egocentric_pheromone + 2 * altercentric_pheromone + 2.5 * good_conflict_pheromone + 0.5 * bad_conflict_pheromone) / 4) ^ pheromone_influence` <br />
 Default factors used by ant:
 * pheromone_influence = 2.0
 
