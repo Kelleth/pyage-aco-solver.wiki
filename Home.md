@@ -41,7 +41,7 @@ Which means that coordinates of city with id = 0 are (x0, y0) etc.
 ## avg_summary_generator.py
 Generates average results with standard deviation from parallel_runner output files.
 ```
-python aco_solver/summary/avg_summary_generator.py number_of_ants iterations dataset_name output_directory
+Usage: python aco_solver/summary/avg_summary_generator.py number_of_ants iterations dataset_name output_directory
 ```
 
 ## summary_generator.py
