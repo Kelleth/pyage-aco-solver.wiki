@@ -17,10 +17,10 @@ The first step in determining the next city is computing attractiveness values f
 
 #### Pheromone update
 Pheromone consists of different 'smells':
-* ACAnt pheromone
-* ECAnt pheromone
-* GCAnt pheromone
-* BCAnt pheromone
+* AtercentricAnt pheromone
+* EgocentricAnt pheromone
+* GoodConflictAnt pheromone
+* BadConflictAnt pheromone
 * unclassified pheromone - for all other ants <br/>
 Total pheromone is sum of all those component pheromones.
 
@@ -47,7 +47,7 @@ Path attractiveness `(1 / distance) ^ distance_influence` <br />
 Default factors used by ant:
 * distance_influence = 3.0
 
-#### Alter Centric Ant (ACAnt)
+#### Altercentric Ant (ACAnt)
 The individuals who are "altercentric" would follow the mass <br />
 Path attractiveness `pheromone ^ pheromone_influence` <br />
 Default factors used by ant:
@@ -70,12 +70,12 @@ They just choose path randomly irrespective of pheromone and distance
  * 15% altercentric
  * 45% good conflict
  * 18% bad conflict
-* **Guilt Condition Population**
+* **Altercentric Condition Population**
  * 3% egocentric
  * 46% altercentric
  * 23% good conflict
  * 28% bad conflict 
-* **Anger Condition Population**
+* **Conflict Handling Condition Population**
  * 6% egocentric
  * 6% altercentric
  * 63% good conflict
