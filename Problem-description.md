@@ -64,18 +64,18 @@ Those bad at conflict handling will behave impulsively (in effect randomly) <br 
 They just choose path randomly irrespective of pheromone and distance
 
 ## Populations
-* **Classic Ant Population** - contains only classic ant
-* **Control Sample Population**
+* **Classic Ant** - contains only classic ant
+* **Control Sample**
  * 22% egocentric
  * 15% altercentric
  * 45% good conflict
  * 18% bad conflict
-* **Altercentric Condition Population**
+* **High Altercentricity Condition**
  * 3% egocentric
  * 46% altercentric
  * 23% good conflict
  * 28% bad conflict 
-* **Conflict Handling Condition Population**
+* **Low Altercentricity Condition**
  * 6% egocentric
  * 6% altercentric
  * 63% good conflict
