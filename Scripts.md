@@ -30,11 +30,11 @@ sh plot.sh
 ## GNUplot scripts
 Every script (except path.plt) needs adjustment of yrange parameter, because plot overwrites legend.
 ### avg_single.plt
-Used to plot results of *_(ac|gc|cs)_avg.dat files. 
+Used to plot results of *_(cs|la|ha)_avg.dat files. 
 
 Result: comparision of all ants (except BC) in specified population  with standard deviation.
 ### avg_single_bc.plt
-Used to plot results of *_(ac|gc|cs)_avg.dat files. 
+Used to plot results of *_(cs|la|ha)_avg.dat files. 
 
 Result: comparision of all ants in specified population with standard deviation.
 ### fitness_avg.plt
