@@ -1,8 +1,10 @@
+# Requirements
+* Python 2.7.X
+* NumPy
+* gnuplot
+
 # Usage
-aco-solver is compatible with Python 2.7.X
-
-
-## parallel_runner.py
+## Running TSP solver - parallel_runner.py
 Used to solve TSP with specified arguments
 ```
 Usage: python aco_solver/runner/parallel_runner.py [options] number_of_ants iterations cities_file
@@ -38,10 +40,10 @@ Which means that coordinates of city with id = 0 are (x0, y0) etc.
 * [TSPLIB examples](https://github.com/skwarq/pyage-aco-solver/tree/master/inputs/examples) downloaded from [TSPLIB website](http://www.iwr.uni-heidelberg.de/groups/comopt/software/TSPLIB95/) and converted to format supported by aco-solver. Best-known solutions are placed in file: **results**
 * [Generated examples](https://github.com/skwarq/pyage-aco-solver/tree/master/inputs/generated) used for simple performance tests. Additional inputs can be generated with input_generator.py by specifying number of cities and map range.
 
-## avg_summary_generator.py
+## Generating average summary - avg_summary_generator.py
 Generates average results with standard deviation from parallel_runner output files.
 ```
 Usage: python aco_solver/summary/avg_summary_generator.py number_of_ants iterations dataset_name output_directory
 ```
 
-## summary_generator.py
+## Generating summary - summary_generator.py
