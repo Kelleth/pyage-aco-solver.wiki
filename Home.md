@@ -43,8 +43,17 @@ Which means that coordinates of city with id = 0 are (x0, y0) etc.
 ### Output
 All output files are stored in 'outputs' directory
 
+* *_best.dat - file with best path's description found by the population (distance, best iteration, time, fitness inside population) - 
+[example](/skwarq/pyage-aco-solver/blob/master/docs/output_examples/berlin52_10_10_cs_best.dat)
+* *_fitness.dat - same as _best.dat, but fitness is presented in stepped way - 
+[example](/skwarq/pyage-aco-solver/blob/master/docs/output_examples/berlin52_10_10_cs_fitness.dat)
+* *_avg.dat - file with average values for population (distance, time, fitness inside population) - 
+[example](/skwarq/pyage-aco-solver/blob/master/docs/output_examples/berlin52_10_10_cs_avg.dat)
+* *_path.dat - file with coordinates of best found path - 
+[example](/skwarq/pyage-aco-solver/blob/master/docs/output_examples/berlin52_10_10_cs_path.dat)
+
 ## Generating average summary
-Generates average results with standard deviation from parallel_runner's output files.
+Generates average results with standard deviation from parallel_runner's output files, needed by gnuplot.
 ```
 Usage: python aco_solver/summary/avg_summary_generator.py number_of_ants iterations city_dataset output_directory
 ```
@@ -54,7 +63,8 @@ Usage: python aco_solver/summary/avg_summary_generator.py number_of_ants iterati
 * output_directory - directory with parallel_runner's output files, summary will be saved to that directory also
 
 ### Input
-Files [dataset_name]_[iterations]_[number_of_ants]_[cs|ca|ha|la]_[0-n].dat
+Parallel_runner's output files
 
 ### Output
-File with average summary
+File with average summary for all computed results for one case - 
+[summary for berlin52 10 10](/skwarq/pyage-aco-solver/blob/master/docs/output_examples/berlin52_10_10_avg_summary.dat)
