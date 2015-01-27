@@ -6,7 +6,7 @@
 # Usage
 ## Running TSP solver
 ```
-Usage: python aco_solver/runner/parallel_runner.py [options] number_of_ants iterations city_dataset
+Usage: python -m aco_solver.runner.parallel_runner [options] number_of_ants iterations city_dataset
 ```
 **Options:**
   * -t - [population type](/skwarq/pyage-aco-solver/wiki/Problem-description#populations) (default 'cs') 
