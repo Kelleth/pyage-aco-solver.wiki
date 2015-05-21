@@ -20,6 +20,13 @@ Usage: python -m aco_solver.runner.parallel_runner [options] number_of_ants iter
   * -q - pheromone deposit (default 1.0)
   * -p - allows user to specify how many times simulation should be run with the same parameters, script will run simulation as parallel process
 
+**Options defining proportions in parametrized colony sample - their sum must be equal 1.0 (default values give control sample proportions):**
+  * --egocentric - proportion of egocentric ants in parametrized colony (between 0.0 and 1.0)
+  * --altercentric - proportion of altercentric ants in parametrized colony (between 0.0 and 1.0)
+  * --goodconflict - proportion of good at conflict handling ants in parametrized colony (between 0.0 and 1.0)
+  * --badconflict - proportion of bad at conflict handling ants in parametrized colony (between 0.0 and 1.0)
+  * --classic - proportion of classic ants in parametrized colony (between 0.0 and 1.0)
+
 **Other:**
 * number_of_ants - population size
 * iterations - number of iterations used in experiment
