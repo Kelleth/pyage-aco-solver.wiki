@@ -58,6 +58,7 @@ These good at conflict handling will wait and observe the others <br />
 Path attractiveness `((14 * egocentric_pheromone + 2 * altercentric_pheromone + 2.5 * good_conflict_pheromone + 0.5 * bad_conflict_pheromone) / 4) ^ pheromone_influence` <br />
 Default factors used by ant:
 * pheromone_influence = 2.0
+Branch good_at_conflict_factors allows to set factors for each pheromone with command line arguments or to set them randomly for each ant (no global settings)
 
 #### Bad Conflict Ant (BCAnt)
 Those bad at conflict handling will behave impulsively (in effect randomly) <br />
@@ -80,3 +81,5 @@ They just choose path randomly irrespective of pheromone and distance
  * 6% altercentric
  * 63% good conflict
  * 25% bad conflict 
+* **Parametrized Colony Sample**
+ * completely configured with command line arguments
