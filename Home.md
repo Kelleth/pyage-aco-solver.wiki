@@ -27,6 +27,15 @@ Usage: python -m aco_solver.runner.parallel_runner [options] number_of_ants iter
   * --badconflict - proportion of bad at conflict handling ants in parametrized colony (between 0.0 and 1.0)
   * --classic - proportion of classic ants in parametrized colony (between 0.0 and 1.0)
 
+**Options for defining probability of random behavior to all ants - only for populations_random_behavior branch:**
+  * --probability - between 0 and 100 defines % chance of random behavior
+
+**Options for defining good at conflict handling factors for each pheromone - only for good_at_conflict_factors branch:**
+  * --ecPheromoneFactor - factor for egocentric pheromone value (default = 14.0)
+  * --acPheromoneFactor - factor for altercentric pheromone value (default = 2.0)
+  * --gcPheromoneFactor - factor for good at conflict pheromone value (default = 2.5)
+  * --bcPheromoneFactor - factor for bad at conflict pheromone value (default = 0.5)
+
 **Other:**
 * number_of_ants - population size
 * iterations - number of iterations used in experiment
