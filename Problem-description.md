@@ -83,3 +83,15 @@ They just choose path randomly irrespective of pheromone and distance
  * 25% bad conflict 
 * **Parametrized Colony Sample**
  * completely configured with command line arguments
+
+## Evolving ants (branch evolving_ants)
+### General idea
+Instead of defining populations with specific number of ants of each type we introduced a solution where we start with all ants of one type, and in certain situations they can evolve into another ant type. We specified hierarchy of ant types into levels, in a way that the bigger level of ant type the smarter it is (it takes into account more information during choosing next path). So we have 5 levels:
+ * Level 0 - Bad at conflict handling ants
+ * Level 1 - Egocentric ants
+ * Level 2 - Altercentric ants
+ * Level 3 - Classic ants
+ * Level 4 - Good at conflict handling ants
+
+Evolving_ants branch introduces solution where all ants start with level 0, and with some probabilities they can evolve into smarter ants when they are not finding better paths, or they can evolve into dumber ants when they are doing good (this ensures some deviation preventing from "need" of ants to become smartest and reaching some local extremum)
+###
